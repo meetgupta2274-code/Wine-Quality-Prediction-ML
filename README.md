@@ -117,7 +117,7 @@ wine-quality-prediction-ml
 ## 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/wine-quality-prediction-ml.git
+git clone https://github.com/meetgupta2274-code/Wine-Quality-Prediction-ML.git
 cd wine-quality-prediction-ml
 ```
 
